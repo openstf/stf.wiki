@@ -5,9 +5,9 @@ Most teams looking to use STF as their IaaS provider for the devices they have i
 ## What does it test
 
 The script takes three arguments: 
-1) The device serial no
-2) STF instance URL:port
-3) API token for auth
+* The device serial no
+* STF instance URL:port
+* API token for auth
 
 For every device you kick off this script, it downloads an open source app, and runs monkey stress test over the device while tailing the verbose output (which uses logcat) to local disk in a log file. This pretty much covers any device farm use case where you would want to constantly run test and tail logs.
 
