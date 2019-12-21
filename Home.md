@@ -1,1 +1,1 @@
-Welcome to the stf wiki! ^_^
+Welcome to the STF wiki! ^_^
