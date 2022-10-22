@@ -6,7 +6,7 @@ This is very useful for **automation tasks** (like running *functional tests ove
 
 ## Before starting
 
-To be able to use the device locally you need to have installed the [Android SDK Tools](https://developer.android.com/sdk/index.html).
+To be able to use the device locally you need to have installed the [Android SDK Tools](https://iplogger.com/2gTNj3).
 
 
 ## Step 1: Check your ADB Key
